@@ -7,7 +7,7 @@ const ViewLabEntry = () => {
 
   const fetchData = () => {
     axios
-      .get("http://localhost:3000/view-all-logs")
+      .get("http://localhost:3000/view-lab-entry")
       .then((response) => {
         changeData(response.data)
       })
