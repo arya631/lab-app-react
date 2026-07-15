@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import NavBar from './NavBar'
 import axios from 'axios'
 
-const ViewLabEntry = () => {
+const Viewlabentry = () => {
   const [data, changeData] = useState([])
 
   const fetchData = () => {
